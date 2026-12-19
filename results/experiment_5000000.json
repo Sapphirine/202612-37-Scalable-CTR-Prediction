@@ -1,0 +1,23 @@
+{
+  "training_records": 5000000,
+  "test_records": 500000,
+  "training_ctr": 0.0321698,
+  "test_ctr": 0.032402,
+  "hash_dimensions": 262144,
+  "max_iterations": 15,
+  "optimizer_iterations": 15,
+  "reg_param": 0.01,
+  "baseline_roc_auc": 0.5,
+  "baseline_log_loss": 0.14299595288726996,
+  "roc_auc": 0.705582450258989,
+  "pr_auc": 0.08763367113639808,
+  "log_loss": 0.1390013726816252,
+  "log_loss_improvement_pct": 2.7934917911934565,
+  "split_runtime_seconds": 1.5875782906077802,
+  "feature_runtime_seconds": 79.04710154235363,
+  "training_runtime_seconds": 40.51607733312994,
+  "evaluation_runtime_seconds": 6.00708470819518,
+  "total_runtime_seconds": 130.3597204159014,
+  "training_throughput_records_per_second": 123407.80078212326,
+  "model_path": "models/lr_5000000"
+}

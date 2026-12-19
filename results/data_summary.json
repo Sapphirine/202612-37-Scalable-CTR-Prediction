@@ -1,0 +1,312 @@
+{
+  "dataset": "Criteo 1TB Click Logs",
+  "date_partition": "2015-02-15",
+  "total_files": 28,
+  "total_records": 21420068,
+  "total_bytes": 1337095072,
+  "total_columns": 40,
+  "schema": [
+    {
+      "name": "label",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_1",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_2",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_3",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_4",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_5",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_6",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_7",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_8",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_9",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_10",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_11",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_12",
+      "type": "int32"
+    },
+    {
+      "name": "integer_feature_13",
+      "type": "int32"
+    },
+    {
+      "name": "categorical_feature_1",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_2",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_3",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_4",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_5",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_6",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_7",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_8",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_9",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_10",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_11",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_12",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_13",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_14",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_15",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_16",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_17",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_18",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_19",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_20",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_21",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_22",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_23",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_24",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_25",
+      "type": "string"
+    },
+    {
+      "name": "categorical_feature_26",
+      "type": "string"
+    }
+  ],
+  "files": [
+    {
+      "file": "part-00079-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 766864,
+      "bytes": 47872279
+    },
+    {
+      "file": "part-00104-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765106,
+      "bytes": 47718593
+    },
+    {
+      "file": "part-00115-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764972,
+      "bytes": 47695926
+    },
+    {
+      "file": "part-00119-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764860,
+      "bytes": 47798713
+    },
+    {
+      "file": "part-00124-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764309,
+      "bytes": 47720873
+    },
+    {
+      "file": "part-00141-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765432,
+      "bytes": 47759888
+    },
+    {
+      "file": "part-00154-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 763427,
+      "bytes": 47622967
+    },
+    {
+      "file": "part-00161-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765228,
+      "bytes": 47801312
+    },
+    {
+      "file": "part-00189-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764825,
+      "bytes": 47717396
+    },
+    {
+      "file": "part-00270-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765979,
+      "bytes": 47796377
+    },
+    {
+      "file": "part-00306-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765423,
+      "bytes": 47719504
+    },
+    {
+      "file": "part-00309-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765185,
+      "bytes": 47765072
+    },
+    {
+      "file": "part-00311-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 766170,
+      "bytes": 47780881
+    },
+    {
+      "file": "part-00373-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765131,
+      "bytes": 47746973
+    },
+    {
+      "file": "part-00386-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765038,
+      "bytes": 47747993
+    },
+    {
+      "file": "part-00392-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764806,
+      "bytes": 47967772
+    },
+    {
+      "file": "part-00479-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765896,
+      "bytes": 47762173
+    },
+    {
+      "file": "part-00491-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764024,
+      "bytes": 47680092
+    },
+    {
+      "file": "part-00497-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764579,
+      "bytes": 47675817
+    },
+    {
+      "file": "part-00511-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764859,
+      "bytes": 47718648
+    },
+    {
+      "file": "part-00528-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765333,
+      "bytes": 47742998
+    },
+    {
+      "file": "part-00540-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765052,
+      "bytes": 47726620
+    },
+    {
+      "file": "part-00569-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764630,
+      "bytes": 47753500
+    },
+    {
+      "file": "part-00570-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764718,
+      "bytes": 47752287
+    },
+    {
+      "file": "part-00593-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 763230,
+      "bytes": 47900161
+    },
+    {
+      "file": "part-00610-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764743,
+      "bytes": 47729289
+    },
+    {
+      "file": "part-00657-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 765425,
+      "bytes": 47755852
+    },
+    {
+      "file": "part-00670-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet",
+      "rows": 764824,
+      "bytes": 47665116
+    }
+  ]
+}

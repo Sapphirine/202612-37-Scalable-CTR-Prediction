@@ -1,0 +1,31 @@
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS system files
+.DS_Store
+.AppleDouble
+
+# Large datasets and trained models
+/data/
+/models/
+
+# Local backup files
+*.bak
+*.tmp
+
+# Credentials and environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Local recordings and screenshots
+/demo/
+/screenshots/
+*.mov
+*.mp4
+
+# Local execution logs
+/logs/*.log

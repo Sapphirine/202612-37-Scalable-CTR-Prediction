@@ -1,0 +1,338 @@
+[
+  {
+    "type": "file",
+    "oid": "a6707d9479da82f60002d075b590391578d78db8",
+    "size": 47872279,
+    "lfs": {
+      "oid": "d0733ed6b4925d0dceadca865e50cfefbccfe8c2f2e5a2d49166aa6368e2435d",
+      "size": 47872279,
+      "pointerSize": 133
+    },
+    "xetHash": "821f5acfcce03edf66ea2d6da97f25fc468cffc13ae9143474391327cf5dfd4b",
+    "path": "data/day=2015-02-15/part-00079-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "ed03931e6099ebc6cf3ca703f655338babe9a999",
+    "size": 47718593,
+    "lfs": {
+      "oid": "6e8e441acbae372eccf591e3bb5c5411f72365d0a1a3fecbe5ca02b3582930a4",
+      "size": 47718593,
+      "pointerSize": 133
+    },
+    "xetHash": "0808f5cb494ef335e1f749370812bc3b162148e11dbfa5fee1f9dcaef7e39fc0",
+    "path": "data/day=2015-02-15/part-00104-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "807db0eaa4831f8e59b2ed11b560d6acea7b8908",
+    "size": 47695926,
+    "lfs": {
+      "oid": "ebd2318b448597cdb8e28286c2c4c10c740009ad5a31c172096aff96ab9f5043",
+      "size": 47695926,
+      "pointerSize": 133
+    },
+    "xetHash": "fa335fcf15e5631121acec3692d669032bf3824396fff8cb99014ec3a762fdca",
+    "path": "data/day=2015-02-15/part-00115-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "65008cdbb621efb2cf6d5952746efeb41f3b9f61",
+    "size": 47798713,
+    "lfs": {
+      "oid": "31e58d3c1e1e2722956db0321ddb610d7c683fa5de97f60d82c48a518faf987e",
+      "size": 47798713,
+      "pointerSize": 133
+    },
+    "xetHash": "81279fc1a8fd224b7b9123d7764159474f1d7bb91dab2b48ceb77f8209cbd263",
+    "path": "data/day=2015-02-15/part-00119-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "0189a407120e792e36f565c2b53a8dfa3809733d",
+    "size": 47720873,
+    "lfs": {
+      "oid": "7eee2071ac4acaf69bf5256ac8bf7976f94960616837d3bfbc8f68563600217e",
+      "size": 47720873,
+      "pointerSize": 133
+    },
+    "xetHash": "fed4f485e92f3ead54ff9d2706e3ec5e7bad57852a790ff683f60069c2789fe4",
+    "path": "data/day=2015-02-15/part-00124-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "bd7dda1f408087b5ad5fea62d59a1334261c32b5",
+    "size": 47759888,
+    "lfs": {
+      "oid": "36b5fbd7f53b315e1ec4e6c501607e9f8af26a0d5290fc6c3102ce710641a711",
+      "size": 47759888,
+      "pointerSize": 133
+    },
+    "xetHash": "2e90c689ca1005d91740e378e39c4a62850b138a3c779a849eb3906d055f94c5",
+    "path": "data/day=2015-02-15/part-00141-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "433bf51c84408b8ddb5398ccc8d4ef763c706bd4",
+    "size": 47622967,
+    "lfs": {
+      "oid": "565e3b18a1783b8ac136d2cdcc626612622b3641fe7d8479b08bc057c315c208",
+      "size": 47622967,
+      "pointerSize": 133
+    },
+    "xetHash": "e16bfebf31865c3a64721b989f893c0b952793591950f8d252d8d1acd8523142",
+    "path": "data/day=2015-02-15/part-00154-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "16059b44259e50d940bc81592b5fe30ec4b40fb9",
+    "size": 47801312,
+    "lfs": {
+      "oid": "44858904c30ff14b419e367baf9e6b55f91e2fd76440109c01cb9e684dd98e56",
+      "size": 47801312,
+      "pointerSize": 133
+    },
+    "xetHash": "9d3f84ef6f8ef2d70ab90ca85e6f3f11083e0d6960d50fe5b322f11fb3c19c69",
+    "path": "data/day=2015-02-15/part-00161-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "f022bec61b114488fe6dff8f5ec801db24da47a0",
+    "size": 47717396,
+    "lfs": {
+      "oid": "3ce2605f40599c898ed1d37297469acd258cd8d6c38d91cdd50d3e1fbb5ee29e",
+      "size": 47717396,
+      "pointerSize": 133
+    },
+    "xetHash": "aab78da929ecab38f2a4920b2310eed9a87cf5c4a93c10f68c4709f5d1d84c79",
+    "path": "data/day=2015-02-15/part-00189-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "198d60bf1f864cfd53574a870ae3bd7b3a065648",
+    "size": 47796377,
+    "lfs": {
+      "oid": "14f6e1b4c75e6376ce08bbe7172576986c6c18743b10db82bc74d886ea340111",
+      "size": 47796377,
+      "pointerSize": 133
+    },
+    "xetHash": "94c3534a772e58ba754c5908f048469ee7ef7654ad4bc89fad605b0c1585c94e",
+    "path": "data/day=2015-02-15/part-00270-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "b84a4f56e89854c70cc9e27275b8cdc9526f8b35",
+    "size": 47719504,
+    "lfs": {
+      "oid": "5c9629b890fac2fecf4773ea6ac24ad42b7bf8faf8e60c03de1f682b4e4acb61",
+      "size": 47719504,
+      "pointerSize": 133
+    },
+    "xetHash": "d1b6452644742f7dd1cab8987c46f62df06958531df7e451482896fabb626cf4",
+    "path": "data/day=2015-02-15/part-00306-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "f79e6a3ce36fbd5c4ba77218c2378bf3281499e7",
+    "size": 47765072,
+    "lfs": {
+      "oid": "4a85711f248979a83ea4f849adf8b1b23638f1da41c2f275ab2a2e68ae30b0a4",
+      "size": 47765072,
+      "pointerSize": 133
+    },
+    "xetHash": "c0d20c2b658b3179e47ad5efa4fa3904e924004c48fbcd691a52f45ff62fe682",
+    "path": "data/day=2015-02-15/part-00309-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "dcd7c4b72f722d1611660ab0ea0fa891575ebdb6",
+    "size": 47780881,
+    "lfs": {
+      "oid": "ce8883ff01d87195720fa40f4aa98d126992fcc9bdfb0316edf06cdaf6af9924",
+      "size": 47780881,
+      "pointerSize": 133
+    },
+    "xetHash": "0dadf5e419c63c599cedb7bf8eb37e15ddda004e83a8b8676dfc55e79e4727d9",
+    "path": "data/day=2015-02-15/part-00311-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "bb0a824b4390e5800578398dcd85f7057babb817",
+    "size": 47746973,
+    "lfs": {
+      "oid": "b82fac60696de0b91f32cee76f2f45afc1e84a6cc45c9dca964f2d5f7d5d28ce",
+      "size": 47746973,
+      "pointerSize": 133
+    },
+    "xetHash": "54baa1d8151e7507c13e4cc08e0a1afed37afd5330984d87a70c912dcc1b7b35",
+    "path": "data/day=2015-02-15/part-00373-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "698e77e92ea34259f7859f0940f64c3719e4ceb5",
+    "size": 47747993,
+    "lfs": {
+      "oid": "9b8153e72f9f479167a30b4e4490c08ab88642d5e51f767019253e15e08433b8",
+      "size": 47747993,
+      "pointerSize": 133
+    },
+    "xetHash": "eed0466af233a15bb8508742b7d5801aa917cfed1ba3f13ef590e2de002fae31",
+    "path": "data/day=2015-02-15/part-00386-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "320bc4635ecdbc893ed524429859f18c0c8a849b",
+    "size": 47967772,
+    "lfs": {
+      "oid": "48014af78e9787eb5336ab84be90fc1ee422b1fbc48b38b100053192b1398796",
+      "size": 47967772,
+      "pointerSize": 133
+    },
+    "xetHash": "13e1fe1b10f7d1193254242e706dc412f15c153d6ccb3ecc0c51297b14ff931f",
+    "path": "data/day=2015-02-15/part-00392-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "b99dbdbba79db896bdf9af35fa1d8a9d98f84888",
+    "size": 47762173,
+    "lfs": {
+      "oid": "221e09a9a70a9c91b5038ad9557478ff06c8f238cbd8acc5e476f512dacc6761",
+      "size": 47762173,
+      "pointerSize": 133
+    },
+    "xetHash": "7c95cbb642b3a6de3c6db4503f1ea6c75868ea883d2c71f428883fa5ac32f10c",
+    "path": "data/day=2015-02-15/part-00479-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "519d257fdfdc68d9ceb98c50e6a28d1409ca6fb4",
+    "size": 47680092,
+    "lfs": {
+      "oid": "d8513fa87acc3abcfb9f27832c96bb759be015f91382fc7028e33a4be80420aa",
+      "size": 47680092,
+      "pointerSize": 133
+    },
+    "xetHash": "fff59309751d4d22f42afdacac85dc2c19b29170e06719eac17099eda974fe38",
+    "path": "data/day=2015-02-15/part-00491-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "13d962b556a73eee0f95b76b375b602e7c7e66fe",
+    "size": 47675817,
+    "lfs": {
+      "oid": "66d1cbed89af0087e68dc1b2a475d5f8315821d519041a8a5397fd5e701c695e",
+      "size": 47675817,
+      "pointerSize": 133
+    },
+    "xetHash": "ed692aa9cc7eb7285e8ae6ada26450dd26fbde3429e594f224e2901b6a7df52f",
+    "path": "data/day=2015-02-15/part-00497-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "4edc74105f2a86ffaa095bc32af75047899798a1",
+    "size": 47718648,
+    "lfs": {
+      "oid": "b8313e8912771d78643e2c0bfd2f699c8b29e4a7b7c97ffdb8729261846588d3",
+      "size": 47718648,
+      "pointerSize": 133
+    },
+    "xetHash": "11b13c9a59b8ac38d48cdaf4aa48f83db34a1fc4ec49cd0adb77d0678c6eedcb",
+    "path": "data/day=2015-02-15/part-00511-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "dcc94c893bb27160be607edba6a012c376ec5cde",
+    "size": 47742998,
+    "lfs": {
+      "oid": "2a2e1977831d252f9a09ac5826a8e2124111be5e6ab35b21e51da03234ea9a56",
+      "size": 47742998,
+      "pointerSize": 133
+    },
+    "xetHash": "8b956cdc08da000b22951d66e487d807c4b2085a35d57a3ba524df280ec329fb",
+    "path": "data/day=2015-02-15/part-00528-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "92e2cab8d3a5049d8991a2937e80de9cb9ce4665",
+    "size": 47726620,
+    "lfs": {
+      "oid": "d259a4c019afba0f3e818795c3cc9fa8068149e75d67ea23ac3399ff53678fd0",
+      "size": 47726620,
+      "pointerSize": 133
+    },
+    "xetHash": "3a8587fea8f2ff21b2bbd3b54fc886be2a530a0172ce4f0dd7adae916f0deed9",
+    "path": "data/day=2015-02-15/part-00540-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "e24de2cdcda28435144de9e171b7376acc34de02",
+    "size": 47753500,
+    "lfs": {
+      "oid": "ef8b1011b1f18f1f719325a285e4417b70dca4f8f2edf1677da1287f0393d020",
+      "size": 47753500,
+      "pointerSize": 133
+    },
+    "xetHash": "d4c9ae888a0faad8d5000f11d21c8a7d9975f01e9749d6c32506f1668af63840",
+    "path": "data/day=2015-02-15/part-00569-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "47099bd470946745e97d874d684197abac2c1294",
+    "size": 47752287,
+    "lfs": {
+      "oid": "d7d8f9eb908419150f3afd6c31fdd9366fc2c77e78cf71868ffb86aeecf1a152",
+      "size": 47752287,
+      "pointerSize": 133
+    },
+    "xetHash": "739c2672a86ccdebdbe5259468e6eb654b443667feed955a1f54d59d513fc2be",
+    "path": "data/day=2015-02-15/part-00570-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "1ed8889f30a56b247055e4a851b0382e30a2d043",
+    "size": 47900161,
+    "lfs": {
+      "oid": "6639d335a22a8263bc21667c6f7cccfeecb224613fa75a1d61780e9775e59c19",
+      "size": 47900161,
+      "pointerSize": 133
+    },
+    "xetHash": "1a871cd61bb2187bf0843c40f1bb6ad50372f58ea406b90b15f62d6eceb3c28a",
+    "path": "data/day=2015-02-15/part-00593-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "8cb7359b752ca85352f1cc07246c591f4f7777a6",
+    "size": 47729289,
+    "lfs": {
+      "oid": "07b46b5debf1cf15ee6c28f9d126551d47a2a2c1afdfeac38d7950729bc64abf",
+      "size": 47729289,
+      "pointerSize": 133
+    },
+    "xetHash": "ba8e722481be8d01d05526ec6ab63791b197256e3af9c5b00bb3df7d842503f7",
+    "path": "data/day=2015-02-15/part-00610-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "ddd793b9c7f5ef9bc159e49757bf5cb58e3a6d02",
+    "size": 47755852,
+    "lfs": {
+      "oid": "08eb94da96c50d65cb5e3b02f34a56d9ce63e9abccff2956588b7977fed0e776",
+      "size": 47755852,
+      "pointerSize": 133
+    },
+    "xetHash": "2cb42f9b99b766f89b1abd8c909113e4ad2cafd373c07095d34f21faa194ad5c",
+    "path": "data/day=2015-02-15/part-00657-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "0dba2e0c7f88b3608df3b9af41dd786d87e223f4",
+    "size": 47665116,
+    "lfs": {
+      "oid": "7b083d0d9464aaa70e6bfd344a797bde56f1fad174b437a0c7de0f8e08439220",
+      "size": 47665116,
+      "pointerSize": 133
+    },
+    "xetHash": "471aad62e93b26c2c7886533211b98359188bd8c815c62cae978107bf8cd23d0",
+    "path": "data/day=2015-02-15/part-00670-99c339d5-fbac-4110-9dcf-75453a61a5c1.c000.snappy.parquet"
+  }
+]

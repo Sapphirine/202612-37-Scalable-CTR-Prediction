@@ -1,0 +1,16 @@
+{
+  "total_records": 21420068,
+  "original_features": 39,
+  "processed_features": 52,
+  "numerical_features": 13,
+  "missing_indicators": 13,
+  "categorical_features": 26,
+  "remaining_null_values": 0,
+  "output_bytes": 1573861637,
+  "etl_runtime_seconds": 152.2325772079639,
+  "validation_runtime_seconds": 10.486511166207492,
+  "etl_throughput_records_per_second": 140706.20357913396,
+  "random_seed": 6893,
+  "split_buckets": 100,
+  "output_path": "data/processed/cleaned"
+}
